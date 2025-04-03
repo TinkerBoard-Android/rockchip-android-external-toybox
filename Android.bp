@@ -334,7 +334,6 @@ toybox_symlinks = [
     "lsattr",
     "lsmod",
     "lsof",
-    "lspci",
     "lsusb",
     "md5sum",
     "memeater",
